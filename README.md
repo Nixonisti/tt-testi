@@ -1,23 +1,22 @@
-# Työnohjaus – Uudenmaan karttatesti
+# Työnohjaus – lähialueiden työnjako (testiversio)
 
-Harjoitussovellus GitHub Pages -julkaisua varten.
+GitHub Pages -testisovellus ilman karttanäkymää.
 
 - 50 ELISA-, 50 VK- ja 50 GC-harjoitustyötä Vantaalla.
-- Pallot kartalla, monivalinta ja urakoitsijalle jako.
-- Työn tilojen muokkaus ja yksinkertainen urakoitsijanäkymä.
-- PWA-sovelluksen perustiedostot.
-- Kaikki työt ovat **kuvitteellisia**; sijainnit ovat aluksi suuntaa antavia testipisteitä.
-- Kartta toimii verkon kautta. Paikallinen tallennus selaimen localStorageen, **ei yhteistä tietokantaa**.
-- Virallisten Vantaan osoitteiden WFS-haku on kokeellinen. Rajapinnan toimivuutta ei ole varmennettu.
-- Asiakastietoja ei saa tallentaa julkiseen GitHub-repositorioon.
+- Työt ryhmitellään niiden koordinaattien perusteella etäisyysrajan (500 m, 1 km, 2 km, 3 km) ympärille.
+- Valitse koko työryhmä, useita ryhmiä tai yksittäisiä töitä ja anna ne urakoitsijalle.
+- Jo varatut osatyöt pysyvät aikaisemmalla urakoitsijalla, ja uusi urakoitsija saa vain osaamisalueensa vapaat osatyöt.
+- Lisäksi työlista, työn tilat ja yksinkertainen urakoitsijanäkymä.
+- Ryhmät ovat aluksi **vain harjoitustesti**: simuloiduista sijainneista ei saa tehdä todellisia työpaketteja.
+- Oikeita osoitteita ja koordinaatteja voi tuoda CSV-tiedostosta muodossa `työnumero;osoite;lat;lon`. Osoiterekisterihaku on kokeellinen, eikä sen toimivuutta ole varmennettu.
+- Tallennus on vain selaimen paikallisessa tallennustilassa. Ei kirjautumista eikä yhteistä tietokantaa.
+- Ei sisällä aikaisempien v31–v39-versioiden kaikkia laajennettuja työnohjausominaisuuksia.
+- Julkiseen GitHub-repositorioon ei saa tallentaa asiakas- tai henkilötietoja.
 
-## GitHub Pages
+## Julkaisu GitHub Pagesiin
 
-Avaa repo → **Settings** → **Pages** → **Build and deployment**.
-Valitse Source: **Deploy from a branch**, Branch: **main**, Folder: **/(root)** → **Save**.
+Avaa Settings → Pages → Build and deployment → Deploy from a branch → main / (root) → Save.
 
-Osoite julkaisemisen jälkeen: https://nixonisti.github.io/tt-testi/
+Sovellus: https://nixonisti.github.io/tt-testi/
 
-Päivittäessä työtä lataa sivu uudelleen; selaimen vanha tallennettu demo pysyy, kunnes painat Palauta testitiedot.
-
-Huom: Tämä on suppeampi kartan ja työnjaon testiversio; aikaisempien v31–v39-versioiden kaikkia lisätoimintoja ei ole siirretty.
+Päivitä sivu saadaksesi uusimman version. Nykyiset testityöt ja työnjaot säilyvät samassa selaimessa; Palauta testitiedot nollaa ne.
