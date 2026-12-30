@@ -1,7 +1,7 @@
 {
-  "name": "Työnohjaus – Uudenmaan karttatesti",
+  "name": "Työnohjaus – lähialueiden työnjako",
   "short_name": "Työnohjaus",
-  "description": "150 harjoitustyön kartta- ja työnjakotesti",
+  "description": "150 harjoitustyön osoiteryhmittely ja työnjako",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
